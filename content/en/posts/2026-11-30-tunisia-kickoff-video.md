@@ -1,7 +1,10 @@
 ---
 title: "AquiCirc in Tunisia: Towards a Circular Water Future"
 date: 2026-11-30
+tags: [Tunisia, Managed Aquifer Recharge, Workshop]
 ---
+
+<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7533123194568843265?collapsed=1" height="508" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>
 
 Discover the AquiCirc kick-off workshop in Tunisia and our research activities in the Enfidha region.
 
